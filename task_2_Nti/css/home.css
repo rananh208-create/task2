@@ -1,0 +1,715 @@
+*{
+    box-sizing: border-box;  
+
+}
+
+
+/* padge 1 */
+header{
+    background-image: url('../images/drew-coffman-1872.jpg');
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 10px;
+     margin-right: 90px;
+     padding-right: 30px;
+     float:right; /*بتسحب اي حاجه جمبها عشان كدا نعملها clr*/
+     /* background-color: red; */
+     
+}
+/* تمنع سحب حاجه جمب float */
+.clr{
+    clear:both;
+}
+/*change color background on move mouse */
+a:hover{
+    color: #bb8b5d;
+}
+li{
+   
+    padding: 0px 10px;
+    margin-bottom: 50px;
+    /* background-color: brown; */
+   
+}
+li a{
+    text-decoration: none;/*no style*/
+    color: white;
+    font-size: 18px;
+}
+nav{
+   display: flex;
+   justify-content: space-between;/*مسافه بين المحتوي*/
+   align-items: center;
+   margin: 0 5px;
+   padding-top: 20px;
+   position: fixed;
+   background-color: rgba(100, 100, 100, 0.2);
+   box-shadow: 0 6px 15px rgba(0,0, 0, 0.3);
+   width: 98%;
+   height: 70px;
+}
+nav img{
+    /* background-color: blue; */
+    width: 15%;
+    height: 50px;
+    padding-left: 50px;
+    margin-left: 90px;
+    margin-bottom: 30px;
+}
+
+.title{
+    color: white;
+    position: absolute;
+    /* background-color: blue; */
+    text-align: center;
+    height:100% ;
+    width: 100%;
+    transform: translateY(120px);
+    padding: 70px;
+    font-size: 20px;/*حجم الخط*/
+    font-family: "Playfair Display", serif;/*نوع الخط*/
+    
+}
+h1{
+    font-size: 66px;
+}
+.button{
+    /* background-color: blanchedalmond; */
+    margin-top: 30px;
+    margin-bottom: 50px;
+    height: 70px;
+    
+}
+/*شكل الازرار */
+button{
+    height: 60px;
+    width: 130px;
+    color: white;
+    background-color:#997c60 ;
+    border-color: #b68c65;
+    border-radius: 5px;
+    font-size: 16px;
+}
+/* change backgeount when clicked */
+button:active{
+    background-color: white;
+    color: black;/*لون الخط يتحول اسود لما اضغط عليه*/
+}
+/* عملت classلي buttonالتاني عشان اتحكم فيه */
+.button2{
+    background-color: rgba(240, 176, 129,0);/*استخدمتrgba عشان اشف background*/
+    border-color: white;
+    
+}
+
+.icon{
+    background-color: white;
+    width: 35px;
+    padding: 5px;
+    margin-left: 50px;
+    transform: translate(1413px,120px);/*حركته علي x,y*/
+    border-radius: 4px;
+    position: fixed;
+}
+.icon ul{
+    display: block;
+    padding-right: 50px;
+    /* background-color: #bb8b5d; */
+
+}
+i{
+    color: #63605d;
+    /* background-color: red; */
+    padding: 7px;
+}
+.icon i:hover{
+    color: rgb(82, 82, 248);
+}
+.loader {
+  --color-1: #fff;
+  --size: 0.7px;
+  width: calc(48 * var(--size));
+  height: calc(78 * var(--size));
+  box-sizing: border-box;
+  border: calc(2 * var(--size)) solid var(--color-1);
+  position: relative;
+  border-radius: 50% 50% 50% 50% / 25% 25% 25% 25%;
+}
+
+.loader::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, 50%);
+  width: calc(10 * var(--size));
+  height: calc(10 * var(--size));
+  background: var(--color-1);
+  border-radius: 50%;
+  animation: fadeDown 1s ease-out infinite;
+}
+
+@keyframes fadeDown {
+   0% {
+    top: 0%;
+    opacity: 1;
+  }
+  100%{
+    top: 60%;
+    opacity: 0%;
+  }
+}
+
+
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    header{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    header{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    header{
+        width:70%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    header{
+        width:100%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    ul{
+        flex-direction: column;
+        text-align: center;
+        background-color: white;
+
+    }
+    
+} 
+
+/* padge2 */
+#about{
+    /* background-color: red; */
+    display:inline-block;
+    width: 100%;
+}
+.photo{
+    width: 48%;
+    display: inline-block;
+    height: 100%;
+}
+.photo img{
+    width: 90%;
+    /* background-color: aqua; */
+    height: 85%;
+    margin: 70px;
+    padding-left: 50px;
+    background-size: cover;
+}
+.text{
+    width: 48%;
+    display:inline-block;
+    float: right ;
+    margin-top: 70px;
+     font-family: "Playfair Display", serif;
+
+}
+.text h2{
+    /* background-color: #bb8b5d; */
+    font-size: 35px;
+    margin-top: 50px;
+    padding-top: 20px;
+}
+
+.text p{
+    line-height: 2.2;
+    color: #6d645c;
+    /* font-family:'lora',serif; */
+}
+
+
+.ul{
+    display: block;
+   /* background-color: bisque;  */
+   transform: translatex(-250px);
+   
+}
+span{
+    font-size: 18px;
+    padding-left: 15px;
+    color: #6d645c;
+    font-family:'lora',serif;
+}
+
+.ul i{
+    background-color:white;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    border-color: #886e56;
+    border: 0.5px solid;
+    color: #886e56;
+    
+}
+.ul li{
+    /* background-color: darkorange; */
+    margin-bottom: 15px;
+}
+@media screen and(min-width:1200px){
+    #about{
+       width: 30% ;
+    }
+    
+}
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    #about{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    #about{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    #about{
+        width:78%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    #about{
+        width:100%;
+    }
+    
+} 
+
+/* padge3 */
+
+#our-offer{
+    background-color: rgba(220, 228, 230,0.2);
+}
+.text2{
+    width: 48%;
+    display:inline-block;
+    margin-top: 70px;
+     font-family: "Playfair Display", serif;
+    float: left;
+    /* background-color: greenyellow; */
+    transform: translate(100px,70px);
+    line-height: 2;
+}
+
+.photo2{
+    width: 48%;
+    display: inline-block;
+    height: 100%;
+}
+.photo2 img{
+    width: 90%;
+    /* background-color: aqua; */
+    height: 85%;
+    margin: 70px;
+    padding-left: 50px;
+    background-size: cover;
+}
+
+@media screen and(min-width:1200px){
+    #our-offer{
+       width: 30% ;
+    }
+    
+}
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    #our-offer{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    #our-offer{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    #our-offer{
+        width:78%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    #our-offert{
+        width:100%;
+    }
+    
+} 
+
+/* padge 4 */
+.gallery{
+    /* background-color: red; */
+    overflow: hidden;
+
+}
+.title4{
+    text-align: center;
+    /* background-color: #63605d; */
+    margin-top: 0px;
+    height: 100px;
+}
+
+.parts{
+    display: flex;
+    margin: 0 70px;
+    overflow: hidden;
+    /* background-color: aqua; */
+}
+.part{
+    width: calc(100%/3);
+    text-align: center;
+}
+.part img{
+    width: 90%;
+    margin-top:30px;
+    /* background-color: aqua; */
+    
+}
+
+@media screen and(min-width:1200px){
+    #gallery{
+       width: 30% ;
+    }
+    
+}
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    #gallery{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    #gallery{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    #gallery{
+        width:78%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    #gallery{
+        width:100%;
+    }
+    
+} 
+
+#blog{
+   background-color: rgba(220, 228, 230,0.2);
+    display: flex;
+    overflow: hidden;
+    margin-top: 70px;
+
+}
+.phones{
+    height: 700px;
+    margin-top: 50px;
+    width: 48%;
+    /* margin-left: 70px; */
+    transform: translateX(120px);
+    line-height: 2;
+    
+}
+.text-map{
+    margin-left: 20px;
+}
+.map{
+    transform: translate(20px,120px);
+    width: 48%;
+    /* background-color: #fff; */
+}
+
+.ul2{
+    display: block;
+   /* background-color: bisque;  */
+   width: 90%;
+   height: 400px;
+   transform:translateX(-20px);
+
+}
+
+
+.ul2 i{
+    background-color:#886e56;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    border-color: #886e56;
+    border: 0.5px solid;
+    color: white;
+    
+}
+.ul2 li{
+    /* background-color: darkorange; */
+    margin-bottom: 15px;
+    padding-top: 20px;
+}
+
+@media screen and(min-width:1200px){
+    #blog{
+       width: 30% ;
+    }
+    
+}
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    #blog{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    #blog{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    #blog{
+        width:78%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    #blog{
+        width:100%;
+    }
+    
+} 
+#contact{
+  
+}
+
+.sec1{
+    display: flex;
+    height: 450px;
+    background-color: #413e39;
+   
+
+}
+.text-sec1{
+  width: 400px;
+  height:300px ;
+  margin-left: 60px;
+  margin-top: 30px;
+  padding-left: 50px;
+  /* background-color: #63cc36; */
+}
+.text-sec1 h4{
+    color: white;
+    font-size: 20px;
+}
+.text-sec1 p{
+    color: #767370;
+    line-height: 28px;
+    /* background-color: #bb8b5d; */
+}
+.ul3{
+    display: block;
+    /* background-color: aqua; */
+    width: 330px;
+    height: 350px;
+    padding: 20px 0;
+    padding-right: 15px;
+    margin-right: 10px;
+    font-size: 4px;
+    margin-top: 40px;
+    position: relative;
+}
+.span-title{
+    color: white;
+    padding: 20px;
+    transform: translateY(10px);
+    /* background-color: #b71a1a; */
+    
+}
+.ul3 li{
+  /* background-color: azure; */
+  padding:10px 0;
+  margin: 0px;
+  font-size: 15px;
+}
+.hr{
+    background-color: rgba(147, 147, 146, 0.258);
+    width: 100%;
+    height: 0.2px;
+}
+.span{
+    font-size: 15px;
+    color: #767370;
+}
+.world-map{
+    /* background-image: url("images/Screenshot 2026-07-02 144659.png"); */
+    position: absolute;
+    /* background-color: antiquewhite; */
+}
+
+.sec2{
+    background-color: #383530;
+    height: 350px;
+    text-align: center;
+    padding-top: 70px;
+}
+.sec2 p{
+    color: white;
+}
+.ul4{
+    transform: translateX(-520px);
+    /* background-color: lawngreen; */
+    height: 40px;
+}
+.facebook i{
+    background-color: #767370;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    color: rgb(190, 197, 201);
+    padding-top: 15px;
+}
+
+.facebook{
+      display: block;
+   /* background-color: bisque;  */
+   width: 90%;
+   height: 40px;
+   transform:translate(10px,-20px);
+}
+.facebook i:hover{
+    background-color:  rgba(36, 36, 196, 0.596);
+    color: white;
+}
+
+.google i{
+    background-color: #767370;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    color: rgb(190, 197, 201);
+    padding-top: 15px;
+}
+
+.google{
+      display: block;
+   /* background-color: bisque;  */
+   width: 90%;
+   height: 40px;
+   transform:translate(10px,-20px);
+}
+.google i:hover{
+    background-color:  rgba(248, 10, 22, 0.918);
+    color: white;
+}
+
+.linkedin i{
+    background-color: #767370;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    color: rgb(190, 197, 201);
+    padding-top: 15px;
+}
+
+.linkedin{
+      display: block;
+   /* background-color: bisque;  */
+   width: 90%;
+   height: 40px;
+   transform:translate(10px,-20px);
+}
+.linkedin i:hover{
+    background-color:  rgba(60, 133, 235, 0.942);
+    color: white;
+}
+
+.twitter i{
+    background-color: #767370;
+    width: 40px;
+    height: 35px;
+    border-radius: 50%;
+    color: rgb(190, 197, 201);
+    padding-top: 15px;
+}
+
+.twitter{
+      display: block;
+   /* background-color: bisque;  */
+   width: 90%;
+   height: 40px;
+   transform:translate(10px,-20px);
+}
+.twitter i:hover{
+    background-color:  rgba(3, 162, 241, 0.833);
+    color: white;
+}
+
+
+@media screen and(min-width:1200px){
+    #contact{
+       width: 30% ;
+    }
+    
+}
+
+@media screen and(max-width:1200px) and(min-width:992px){
+    #contact{
+        width:33.33%;
+    }
+    
+} 
+@media screen and(max-width:991px) and(min-width:768px){
+    #contact{
+        width:50%;
+    }
+    
+} 
+@media screen and(max-width:767px) and(min-width:600px){
+    #contact{
+        width:78%;
+    }
+    
+} 
+@media screen and(max-width:599px){
+    #contact{
+        width:100%;
+    }
+    
+} 
+
